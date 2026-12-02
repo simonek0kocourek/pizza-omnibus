@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="cs" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pizza Omnibus | Zborovská 33, Praha 5 – Smíchov</title>
+  <meta name="description" content="Pizza Omnibus na Zborovské 33, Praha 5 – Smíchov. Křupavá italská pizza, čerstvé těstoviny, saláty, dezerty, italská vína Primitivo a Chianti a káva Lavazza. Hodnocení 4,5 ★." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D1B18'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='16' font-weight='bold' fill='%23B33A2B' font-family='Georgia,serif'%3EO%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            linen: '#FAF7F1',
+            surface: '#FFFFFF',
+            warmtrattoria: '#F0EAE0',
+            espresso: '#1D1B18',
+            tomato: '#B33A2B',
+            tomatohover: '#952E22',
+            basil: '#4A6B4E',
+            ink: '#1E1B18',
+            muted: '#625B53',
+            bordertrattoria: '#E4DDD1',
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body { background-color: #FAF7F1; color: #1E1B18; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    .font-display { font-family: 'Cormorant Garamond', Georgia, serif; letter-spacing: -0.01em; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Pizza Omnibus",
+      "servesCuisine": ["Italian", "Pizza", "Pasta"],
+      "telephone": "+420775414802",
+      "email": "omnibusint@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Zborovská 541/33",
+        "addressLocality": "Praha 5 - Smíchov",
+        "postalCode": "150 00",
+        "addressCountry": "CZ"
+      },
+      "openingHoursSpecification": [{
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday"],
+        "opens": "11:00",
+        "closes": "22:00"
+      }],
+      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.5", "reviewCount": "329" }
+    }
+  </script>
+</head>
+<body class="bg-linen text-ink selection:bg-tomato selection:text-white">
+
+  <header class="sticky top-0 z-40 bg-linen/95 backdrop-blur border-b border-bordertrattoria">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-[72px] flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-espresso text-white font-display font-bold text-2xl flex items-center justify-center shrink-0">O</div>
+        <div class="leading-tight">
+          <div class="font-display font-bold text-xl text-ink">Pizza Omnibus</div>
+          <div class="text-[11px] text-muted">Zborovská 33 · Smíchov</div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-muted">
+        <a href="#kuchyne" class="hover:text-ink transition-colors" data-cs="Italská kuchyně" data-en="Italian Kitchen">Italská kuchyně</a>
+        <a href="#hodiny" class="hover:text-ink transition-colors" data-cs="Otevírací doba" data-en="Hours">Otevírací doba</a>
+        <a href="#kontakt" class="hover:text-ink transition-colors" data-cs="Kontakt &amp; Mapa" data-en="Location">Kontakt &amp; Mapa</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="lang-toggle" type="button" class="px-3 py-2 rounded-xl border border-bordertrattoria bg-surface text-xs font-bold text-ink hover:bg-warmtrattoria transition-colors">EN</button>
+        <a href="tel:+420775414802" class="hidden sm:inline-flex items-center bg-tomato hover:bg-tomatohover text-white text-sm font-semibold px-4 py-2.5 rounded-xl transition-colors tabular-nums">
+          +420 775 414 802
+        </a>
+        <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-xl border border-bordertrattoria bg-surface text-ink" aria-label="Menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-bordertrattoria bg-surface px-4 py-4 space-y-1.5">
+      <a href="#kuchyne" class="block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-warmtrattoria" data-cs="Italská kuchyně" data-en="Italian Kitchen">Italská kuchyně</a>
+      <a href="#hodiny" class="block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-warmtrattoria" data-cs="Otevírací doba" data-en="Hours">Otevírací doba</a>
+      <a href="#kontakt" class="block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-warmtrattoria" data-cs="Kontakt &amp; Mapa" data-en="Location">Kontakt &amp; Mapa</a>
+      <a href="tel:+420775414802" class="mt-2 block w-full text-center bg-tomato text-white text-sm font-semibold py-2.5 rounded-xl tabular-nums">+420 775 414 802</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="py-8 sm:py-16 lg:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-7 space-y-5 sm:space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface border border-bordertrattoria text-xs sm:text-sm font-medium shadow-sm">
+            <span class="text-amber-500">★★★★★</span>
+            <span class="font-bold tabular-nums">4,5</span>
+            <span class="text-muted" data-cs="· 329 recenzí na Google · Smíchov" data-en="· 329 Google reviews · Smíchov">· 329 recenzí na Google · Smíchov</span>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.7rem] font-bold text-ink leading-[1.06]" data-cs="Křupavá italská pizza, těstoviny a víno na Smíchově" data-en="Crispy Italian Pizza, Fresh Pasta &amp; Wine in Smíchov">
+            Křupavá italská pizza, těstoviny a víno na Smíchově
+          </h1>
+
+          <p class="text-[15px] sm:text-lg text-muted leading-relaxed max-w-xl" data-cs="Italská trattorie ve Zborovské ulici. Klasické pizzy, těstoviny, čerstvé saláty, italská vína Primitivo a Chianti i káva Lavazza – na posezení i s sebou." data-en="Neighborhood Italian trattoria on Zborovská Street. Crispy classic pizzas, pasta, fresh salads, Primitivo &amp; Chianti wines, and Lavazza espresso—dine in or takeaway.">
+            Italská trattorie ve Zborovské ulici. Klasické pizzy, těstoviny, čerstvé saláty, italská vína Primitivo a Chianti i káva Lavazza – na posezení i s sebou.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3 pt-1">
+            <a href="tel:+420775414802" class="w-full sm:w-auto inline-flex items-center justify-center bg-tomato hover:bg-tomatohover text-white font-semibold px-6 py-3.5 rounded-xl transition-colors shadow-sm tabular-nums">
+              <span data-cs="Objednat / Rezervace: +420 775 414 802" data-en="Order / Book: +420 775 414 802">Objednat / Rezervace: +420 775 414 802</span>
+            </a>
+            <a href="#kuchyne" class="w-full sm:w-auto inline-flex items-center justify-center bg-surface hover:bg-warmtrattoria text-ink font-semibold px-6 py-3.5 rounded-xl border border-bordertrattoria transition-colors" data-cs="Podívat se na nabídku" data-en="Explore Kitchen">
+              Podívat se na nabídku
+            </a>
+          </div>
+
+          <div class="rounded-2xl bg-surface border border-bordertrattoria p-4 sm:p-5 shadow-sm max-w-xl flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="space-y-0.5">
+              <div class="flex items-center gap-2">
+                <span id="open-dot" class="w-2.5 h-2.5 rounded-full bg-emerald-600 shrink-0"></span>
+                <span id="open-label" class="text-sm font-bold text-ink">Právě otevřeno</span>
+              </div>
+              <p class="text-xs sm:text-sm text-muted tabular-nums" data-cs="Út–So 11:00 – 22:00 · Po, Ne zavřeno" data-en="Tue–Sat 11:00 – 22:00 · Mon, Sun closed">Út–So 11:00 – 22:00 · Po, Ne zavřeno</p>
+            </div>
+            <div class="sm:text-right border-t sm:border-t-0 sm:border-l border-bordertrattoria pt-2 sm:pt-0 sm:pl-4 text-xs">
+              <div class="uppercase tracking-wider font-semibold text-muted" data-cs="Adresa" data-en="Location">Adresa</div>
+              <div class="font-semibold text-ink mt-0.5">Zborovská 541/33, Praha 5</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-bordertrattoria bg-surface shadow-md flex flex-col">
+            <div class="bg-[#EDE6DA] p-4 sm:p-8 aspect-[16/10] sm:aspect-[4/3] lg:aspect-[4/3.6] flex items-center justify-center">
+              <div class="w-full h-full rounded-xl sm:rounded-2xl border-2 border-dashed border-[#C9BEA9] flex flex-col items-center justify-center text-center px-5 py-6">
+                <div class="w-11 h-11 rounded-xl bg-surface/80 border border-bordertrattoria flex items-center justify-center text-tomato mb-3">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z"/><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z"/></svg>
+                </div>
+                <div class="font-display text-2xl font-bold text-ink" data-cs="Prostor pro fotku pizzy a trattorie" data-en="Space for Your Pizza &amp; Trattoria Photo">Prostor pro fotku pizzy a trattorie</div>
+                <p class="text-xs text-muted mt-1 max-w-xs" data-cs="Zde doplníme autentické fotografie ze Zborovské 33" data-en="Ready for real photos from Zborovská 33">Zde doplníme autentické fotografie ze Zborovské 33</p>
+              </div>
+            </div>
+            <div class="bg-surface border-t border-bordertrattoria px-5 py-3.5 flex items-center justify-between text-xs text-muted">
+              <span class="font-semibold text-basil" data-cs="Posezení i jídlo s sebou" data-en="Dine-in &amp; Takeaway">Posezení i jídlo s sebou</span>
+              <span>Smíchov</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kuchyne" class="py-12 sm:py-20 bg-warmtrattoria border-y border-bordertrattoria">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mb-10">
+          <div class="text-xs font-bold uppercase tracking-wider text-tomato mb-1.5" data-cs="Nabídka kuchyně" data-en="Our Kitchen">Nabídka kuchyně</div>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-ink" data-cs="Italská klasika na Smíchově" data-en="Italian Trattoria Favorites">Italská klasika na Smíchově</h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-5">
+          <div class="rounded-2xl bg-surface border border-bordertrattoria p-6 space-y-2 shadow-sm">
+            <div class="text-xs font-bold uppercase tracking-wider text-basil" data-cs="Z pece" data-en="From the Oven">Z pece</div>
+            <h3 class="font-display text-2xl font-bold text-ink" data-cs="Křupavá italská pizza" data-en="Crispy Italian Pizza">Křupavá italská pizza</h3>
+            <p class="text-sm text-muted leading-relaxed" data-cs="Široký výběr klasických italských pizz připravovaných na tenkém křupavém těstě." data-en="Wide selection of classic Italian pizzas baked on thin, crispy crust.">Široký výběr klasických italských pizz připravovaných na tenkém křupavém těstě.</p>
+          </div>
+          <div class="rounded-2xl bg-surface border border-bordertrattoria p-6 space-y-2 shadow-sm">
+            <div class="text-xs font-bold uppercase tracking-wider text-basil" data-cs="Těstoviny &amp; Saláty" data-en="Pasta &amp; Salads">Těstoviny &amp; Saláty</div>
+            <h3 class="font-display text-2xl font-bold text-ink" data-cs="Pasta, saláty &amp; dezerty" data-en="Pasta, Fresh Salads &amp; Desserts">Pasta, saláty &amp; dezerty</h3>
+            <p class="text-sm text-muted leading-relaxed" data-cs="Tradiční italské těstoviny, čerstvé zeleninové saláty a sladká tečka na závěr." data-en="Traditional Italian pasta dishes, fresh salads, and house desserts.">Tradiční italské těstoviny, čerstvé zeleninové saláty a sladká tečka na závěr.</p>
+          </div>
+          <div class="rounded-2xl bg-surface border border-bordertrattoria p-6 space-y-2 shadow-sm">
+            <div class="text-xs font-bold uppercase tracking-wider text-basil" data-cs="Vína &amp; Espresso" data-en="Wine &amp; Espresso">Vína &amp; Espresso</div>
+            <h3 class="font-display text-2xl font-bold text-ink" data-cs="Primitivo, Chianti &amp; Lavazza" data-en="Primitivo, Chianti &amp; Lavazza">Primitivo, Chianti &amp; Lavazza</h3>
+            <p class="text-sm text-muted leading-relaxed" data-cs="Lahvová italská vína (cca 550–650 Kč / 0,75 l) a pravé espresso Lavazza." data-en="Bottled Italian wines (~550–650 Kč / 0.75l) alongside authentic Lavazza coffee.">Lahvová italská vína (cca 550–650 Kč / 0,75 l) a pravé espresso Lavazza.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hodiny" class="py-12 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-5 rounded-2xl bg-surface border border-bordertrattoria p-6 sm:p-8 flex flex-col justify-between space-y-5 shadow-sm">
+          <div class="space-y-4">
+            <h2 class="font-display text-3xl font-bold text-ink">Pizza Omnibus</h2>
+            <p class="text-sm text-muted">Zborovská 541/33, 150 00 Praha 5 – Smíchov</p>
+            <div class="space-y-3 text-sm sm:text-base tabular-nums">
+              <div>
+                <div class="text-xs text-muted" data-cs="Telefon" data-en="Phone">Telefon</div>
+                <a href="tel:+420775414802" class="font-bold text-lg text-ink hover:text-tomato">+420 775 414 802</a>
+              </div>
+              <div>
+                <div class="text-xs text-muted">E-mail</div>
+                <a href="mailto:omnibusint@gmail.com" class="font-medium text-ink hover:text-tomato break-all">omnibusint@gmail.com</a>
+              </div>
+              <div>
+                <div class="text-xs text-muted" data-cs="Otevírací doba" data-en="Hours">Otevírací doba</div>
+                <div class="font-semibold text-ink" data-cs="Út–So: 11:00 – 22:00 (Po, Ne zavřeno)" data-en="Tue–Sat: 11:00 – 22:00 (Mon, Sun closed)">Út–So: 11:00 – 22:00 (Po, Ne zavřeno)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="kontakt" class="lg:col-span-7 rounded-2xl overflow-hidden border border-bordertrattoria bg-warmtrattoria min-h-[320px] shadow-sm">
+          <iframe
+            title="Mapa: Pizza Omnibus, Zborovská 541/33, Praha 5"
+            src="https://maps.google.com/maps?q=Pizza%20Omnibus%2C%20Zborovsk%C3%A1%20541%2F33%2C%20Praha%205&t=&z=17&ie=UTF8&iwloc=&output=embed"
+            class="w-full h-full min-h-[340px] border-0"
+            loading="eager"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-espresso text-white/80 pt-10 pb-24 sm:py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between gap-4 text-sm">
+      <div>
+        <div class="font-display font-bold text-white text-lg">Pizza Omnibus</div>
+        <div class="text-xs text-white/65">Zborovská 541/33, 150 00 Praha 5 – Smíchov</div>
+      </div>
+      <div class="sm:text-right text-xs text-white/65 tabular-nums">+420 775 414 802 · omnibusint@gmail.com</div>
+    </div>
+  </footer>
+
+  <div class="fixed bottom-0 inset-x-0 z-40 sm:hidden bg-surface/95 backdrop-blur border-t border-bordertrattoria px-3 py-2.5">
+    <div class="grid grid-cols-2 gap-2.5 tabular-nums">
+      <a href="tel:+420775414802" class="inline-flex items-center justify-center bg-tomato text-white text-xs font-semibold py-3 rounded-xl" data-cs="Zavolat" data-en="Call Us">Zavolat</a>
+      <a href="#kuchyne" class="inline-flex items-center justify-center bg-warmtrattoria text-ink text-xs font-semibold py-3 rounded-xl" data-cs="Nabídka" data-en="Menu">Nabídka</a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Prague', weekday: 'short', hour: '2-digit', hour12: false }).formatToParts(new Date());
+      const map = Object.fromEntries(parts.map(p => [p.type, p.value]));
+      const h = Number(map.hour);
+      const day = map.weekday;
+      const dot = document.getElementById('open-dot');
+      const label = document.getElementById('open-label');
+      if (day === 'Mon' || day === 'Sun') {
+        dot.className = 'w-2.5 h-2.5 rounded-full bg-muted shrink-0';
+        label.dataset.cs = 'V pondělí a neděli máme zavřeno';
+        label.dataset.en = 'Closed Mon & Sun';
+      } else {
+        const isOpen = h >= 11 && h < 22;
+        dot.className = `w-2.5 h-2.5 rounded-full shrink-0 ${isOpen ? 'bg-emerald-600' : 'bg-muted'}`;
+        label.dataset.cs = isOpen ? 'Právě otevřeno · do 22:00' : 'Otevíráme v 11:00';
+        label.dataset.en = isOpen ? 'Open now · until 22:00' : 'Opens at 11:00';
+      }
+      label.textContent = label.dataset.cs;
+    })();
+
+    let lang = 'cs';
+    document.getElementById('lang-toggle').addEventListener('click', (e) => {
+      lang = lang === 'cs' ? 'en' : 'cs';
+      e.currentTarget.textContent = lang === 'cs' ? 'EN' : 'CZ';
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-cs]').forEach(el => { el.innerHTML = el.dataset[lang]; });
+    });
+
+    const mBtn = document.getElementById('mobile-menu-btn');
+    const mMenu = document.getElementById('mobile-menu');
+    mBtn.addEventListener('click', () => mMenu.classList.toggle('hidden'));
+    mMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mMenu.classList.add('hidden')));
+  </script>
+</body>
+</html>
